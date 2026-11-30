@@ -121,25 +121,7 @@ This project follows a structured machine learning workflow, including data audi
     - Random seed:
     - Evaluation metrics:
     - Data leakage prevention:
-  
-#### Results
-* Main findings and best-performing model
-
-#### Limitations
-* Dataset limitation
-* Methodological limitation
-* Model limitation
-* Responsible machine learning consideration
-
-#### References and Assistance
-
-##### References
-
-* Dataset citation
-* External sources
-
-##### Assistance Declaration
 
 #### Final Report
 
-The final report is available at /reports/final_report.pdf.
+The final report, including key results, conclusions, limitations and future work is available at /reports/final_report.pdf.
