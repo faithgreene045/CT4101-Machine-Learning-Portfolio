@@ -125,3 +125,7 @@ This project follows a structured machine learning workflow, including data audi
 #### Final Report
 
 The final report, including key results, conclusions, limitations and future work is available at /reports/final_report.pdf.
+
+#### Video Presentation
+
+The video presentation for this project can be found at the following link: https://drive.google.com/file/d/1LBdNk_Zv_2kGzHCT_-8CI0CsikkC3TcY/view?usp=sharing
